@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">My Website</h1>
+
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#works">Works</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-button" id="menuButton" aria-label="メニューを開く">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="label">Welcome</p>
+          <h2>自分の活動や作品を紹介するWebサイト</h2>
+          <p>
+            このページは、HTML・CSS・JavaScriptだけで作ったシンプルなWebサイトです。
+            自己紹介、制作物、連絡先などを自由に書き換えて使えます。
+          </p>
+          <div class="hero-buttons">
+            <a class="button primary" href="#works">作品を見る</a>
+            <a class="button secondary" href="#contact">問い合わせ</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <p class="card-title">Profile</p>
+          <p class="card-name">Your Name</p>
+          <p class="card-text">
+            ここに学校名、学んでいる分野、興味のある技術などを書けます。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title">About</h2>
+        <p class="section-lead">
+          このサイトについて、または自分自身について紹介する欄です。
+        </p>
+
+        <div class="about-grid">
+          <div class="info-card">
+            <h3>学んでいること</h3>
+            <p>プログラミング、組込みシステム、Web制作など。</p>
+          </div>
+          <div class="info-card">
+            <h3>興味のある分野</h3>
+            <p>AI、Webアプリ、ソフトウェア開発、電子工作など。</p>
+          </div>
+          <div class="info-card">
+            <h3>目標</h3>
+            <p>学んだことを形にして、作品として公開できるようにすること。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gray" id="works">
+      <div class="container">
+        <h2 class="section-title">Works</h2>
+        <p class="section-lead">
+          制作物や課題、GitHubで公開しているプロジェクトなどを載せられます。
+        </p>
+
+        <div class="works-grid">
+          <article class="work-card">
+            <h3>Webサイト制作</h3>
+            <p>HTMLとCSSを使って作成した自己紹介サイトです。</p>
+            <a href="#">詳細を見る</a>
+          </article>
+
+          <article class="work-card">
+            <h3>プログラム課題</h3>
+            <p>C言語やPythonで作成したプログラムを紹介できます。</p>
+            <a href="#">詳細を見る</a>
+          </article>
+
+          <article class="work-card">
+            <h3>GitHubプロジェクト</h3>
+            <p>GitHubに公開したリポジトリへのリンクを貼れます。</p>
+            <a href="#">詳細を見る</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-box">
+        <h2 class="section-title">Contact</h2>
+        <p>
+          連絡先やSNS、GitHubのリンクなどをここに書きます。
+        </p>
+        <a class="button primary" href="mailto:example@example.com">メールする</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 My Website. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
